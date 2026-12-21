@@ -1,0 +1,5 @@
+poutcome,customers,subscribers,yes_rate_pct,times_overall_rate,p_value_chi_square
+success,1051,670,63.7488,5.4496,0.0
+failure,3378,421,12.463,1.0654,0.0
+other,1301,211,16.2183,1.3864,0.0
+unknown,25917,2400,9.2603,0.7916,0.0
