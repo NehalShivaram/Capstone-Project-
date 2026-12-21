@@ -1,8 +1,5 @@
 streamlit
 pandas
-numpy
-scipy
 matplotlib
-joblib
-scikit-learn==1.6.1
-lightgbm==4.6.0
+scikit-learn==<keep your version>
+lightgbm==<keep your version>
