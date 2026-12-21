@@ -1,8 +1,0 @@
-Metric,Validation,Test,Test 95% CI low,Test 95% CI high,Logistic regression baseline (test)
-ROC_AUC,0.8081,0.7965,0.7766,0.8164,0.772
-PR_AUC,0.4598,0.4609,0.4218,0.4987,0.4228
-Recall_at_precision_40,0.5995,0.5725,,,0.5132
-Top_decile_lift,4.428,4.4714,,,4.1691
-Calls_saved_pct_at_80pct_recall,56.8564,53.4061,,,50.1769
-Brier_score,0.0804,0.0804,,,
-Calibration_error_ECE,0.0112,0.0047,,,

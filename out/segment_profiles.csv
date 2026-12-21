@@ -1,6 +1,0 @@
-segment,customers,yes_rate_train_pct,avg_age,median_balance,pct_housing_loan,pct_personal_loan,pct_contacted_before,pct_earlier_success,top_job,top_marital,top_education,top_recency,share_of_customers_pct,yes_rate_val_pct,customers_val,times_overall_rate
-1,1930,14.56,43.3,7556.0,47.2,6.84,13.83,3.06,management,married,secondary,never,6.1,12.95,417,1.24
-2,14695,9.38,33.79,314.0,64.51,17.48,0.0,0.0,blue-collar,married,secondary,never,46.43,8.86,3171,0.8
-3,4237,20.49,39.36,523.0,65.85,14.07,100.0,16.66,management,married,secondary,d181_365,13.39,23.12,917,1.75
-4,9718,9.16,51.75,445.0,39.13,16.83,1.69,0.75,blue-collar,married,secondary,never,30.71,9.02,2052,0.78
-5,1067,26.71,41.26,623.0,60.07,13.31,100.0,19.96,management,married,secondary,d181_365,3.37,27.56,225,2.28

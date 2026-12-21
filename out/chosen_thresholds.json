@@ -1,6 +1,0 @@
-{
-  "scorer": "Isotonic calibration",
-  "Best F1": 0.26543989422535735,
-  "Precision >= 0.40, highest recall": 0.16018864080645773,
-  "Reach 80% of subscribers, fewest calls": 0.06756304715228263
-}
